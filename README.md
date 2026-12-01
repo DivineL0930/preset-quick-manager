@@ -1,6 +1,3 @@
-直接复制下面这段内容，在你的 GitHub 仓库页面点击 **Add file** → **Create new file**，文件名填 `README.md`，粘贴进去后点击右上角 **Commit changes** 即可。
-
-```markdown
 # 预设快速查看与清理器 (Preset Quick Manager)
 
 一款适用于 SillyTavern（酒馆 / TauriTavern）的轻量级前端扩展，用于快速浏览、核对和批量清理各类预设。
