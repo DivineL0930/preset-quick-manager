@@ -19,11 +19,7 @@
 1. 打开 SillyTavern，点击顶部导航栏的 **扩展（积木/拼图图标）**。
 2. 点击 **安装扩展（Install Extension）**。
 3. 粘贴以下仓库链接并点击安装：
-   ```text
    [https://github.com/DivineL0930/preset-quick-manager](https://github.com/DivineL0930/preset-quick-manager)
-
-```
-
 4. 安装完成后刷新页面即可使用。
 
 ### 方法二：手动安装
